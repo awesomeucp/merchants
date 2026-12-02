@@ -1,0 +1,49 @@
+{
+  "slug": "vuvu-gallery",
+  "name": "VuVu Gallery",
+  "url": "https://www.vuvu.nl",
+  "description": "Original art on aluminium that changes with light and movement, spec-ready for hotels and offices: fire class D-s2,d0, photography licence included, made to size.",
+  "logo": {
+    "url": "https://www.vuvu.nl/VuVu_Logo_black.svg",
+    "width": 200,
+    "height": 200,
+    "alt": "VuVu Gallery logo"
+  },
+  "categories": ["home"],
+  "tags": ["art", "original-art", "hotel-art", "commercial-interiors", "fire-rated", "commissions"],
+  "ucpProfile": {
+    "version": "2026-08-25",
+    "wellKnownUrl": "https://www.vuvu.nl/.well-known/ucp",
+    "capabilities": [
+      {
+        "name": "dev.ucp.shopping.catalog.search",
+        "version": "2026-08-25",
+        "spec": "https://ucp.dev/2026-08-25/specification/shopping/catalog/",
+        "schema": "https://ucp.dev/2026-08-25/schemas/shopping/catalog_search.json"
+      },
+      {
+        "name": "dev.ucp.shopping.catalog.lookup",
+        "version": "2026-08-25",
+        "spec": "https://ucp.dev/2026-08-25/specification/shopping/catalog/",
+        "schema": "https://ucp.dev/2026-08-25/schemas/shopping/catalog_lookup.json"
+      }
+    ],
+    "services": {
+      "dev.ucp.shopping": {
+        "version": "2026-08-25",
+        "spec": "https://ucp.dev/2026-08-25/specification/overview/",
+        "rest": {
+          "endpoint": "https://www.vuvu.nl/ucp",
+          "schema": "https://ucp.dev/2026-08-25/services/shopping/rest.openapi.json"
+        }
+      }
+    },
+    "paymentHandlers": []
+  },
+  "metadata": {
+    "submittedAt": "2026-12-02T21:00:00Z",
+    "submittedBy": "Joham",
+    "verified": false,
+    "featured": false
+  }
+}
