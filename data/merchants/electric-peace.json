@@ -1,0 +1,60 @@
+{
+    "slug": "electric-peace",
+    "name": "Electric Peace",
+    "url": "https://electricpeace.xyz",
+    "description": "Custom AI assisted art for businesses and creators: art QR codes, animated GIFs, avatars, YouTube thumbnails and creator bundles, with digital files delivered by email.",
+    "logo": {
+        "url": "https://electricpeace.xyz/favicon.svg",
+        "width": 64,
+        "height": 64,
+        "alt": "Electric Peace Logo"
+    },
+    "categories": [
+        "tech"
+    ],
+    "tags": [
+        "digital-art",
+        "qr-code",
+        "thumbnails",
+        "ai-agents",
+        "mcp"
+    ],
+    "ucpProfile": {
+        "version": "2026-01",
+        "wellKnownUrl": "https://electricpeace.xyz/.well-known/ucp",
+        "capabilities": [
+            {
+                "name": "catalog",
+                "endpoint": "https://electricpeace.xyz/api/v1/catalog"
+            },
+            {
+                "name": "checkout",
+                "endpoint": "https://electricpeace.xyz/api/v1/orders",
+                "payment": "stripe_checkout_hosted",
+                "status_endpoint": "https://electricpeace.xyz/api/v1/orders/{order_id}"
+            }
+        ],
+        "services": {
+            "shopping": {
+                "rest": {
+                    "endpoint": "https://electricpeace.xyz/api/v1",
+                    "openapi": "https://electricpeace.xyz/openapi.json"
+                }
+            }
+        },
+        "paymentHandlers": [
+            {
+                "name": "stripe_checkout_hosted",
+                "providers": [
+                    "Stripe Checkout"
+                ]
+            }
+        ]
+    },
+    "metadata": {
+        "submittedAt": "2026-12-28T06:05:00Z",
+        "submittedBy": "electricpeace",
+        "verified": false,
+        "featured": false
+    }
+}
