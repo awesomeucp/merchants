@@ -2,7 +2,7 @@
   "slug": "vuvu-gallery",
   "name": "VuVu Gallery",
   "url": "https://www.vuvu.nl",
-  "description": "Original art on aluminium that changes with light and movement, spec-ready for hotels and offices: fire class D-s2,d0, photography licence included, made to size.",
+  "description": "Original art on aluminium that changes with light and movement, spec-ready for hotels and offices: photography licence included, made to size.",
   "logo": {
     "url": "https://www.vuvu.nl/VuVu_Logo_black.svg",
     "width": 200,
@@ -10,7 +10,7 @@
     "alt": "VuVu Gallery logo"
   },
   "categories": ["home"],
-  "tags": ["art", "original-art", "hotel-art", "commercial-interiors", "fire-rated", "commissions"],
+  "tags": ["art", "original-art", "hotel-art", "commercial-interiors", "commissions"],
   "ucpProfile": {
     "version": "2026-08-25",
     "wellKnownUrl": "https://www.vuvu.nl/.well-known/ucp",
